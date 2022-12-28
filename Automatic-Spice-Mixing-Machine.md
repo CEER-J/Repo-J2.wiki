@@ -29,6 +29,9 @@
 | 20 | is the packaging also automatic	| No the packaging is manual | | | yes |
 
 
+## problem definition
+"design an automatic spice mixing machine. Machine must not exceed the volume of 1 cubic feet , budget to build should not exceed Rs. 3500and machine must not weigh more than 2kgs.The machine should mix all the spices in definite proportions and give the desired masala."
+
 
 
 
