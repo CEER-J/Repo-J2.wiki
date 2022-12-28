@@ -1,3 +1,7 @@
+# Need Statement
+"A hotel needs a spice mixing machine so that it can reduce the time and manual effort of people".
+
+
 # Automatic spice mixing machine
 ## Project objective, functions and constraints
 
