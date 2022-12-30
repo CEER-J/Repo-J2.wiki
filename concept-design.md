@@ -27,6 +27,10 @@
 
 
 
+# Interaction details:
+
+
+
 
 
 
