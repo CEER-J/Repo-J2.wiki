@@ -1,4 +1,4 @@
-# functions from user and design perspective:
+# Functions from user and design perspective:
 | Sl | functions from user perspective | functions from designer perspective |
 | -- | ------ | ---------- |
 | 1 | The machine should be able to mix upto 4 sipces	| Yes the machine will be able to mix 4 spices 
@@ -23,7 +23,7 @@
 
 
 
-# subsystems identified:
+# Subsystems Identified:
 |SL| 	  Subsystem
 |--| ----|
 |1|	Holding unit
