@@ -29,7 +29,30 @@
 
 # Interaction details:
 
+# Interaction details
+ |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
+ |-----------|-----------|-----------|-----------|
+ |Spatial|-----|---------|-----|
+ |Data|Yes| No| No|
+ |Material| No|Yes|No|
 
+|Subsystem 2|Subsystem 1|Subsystem 3| Subsystem 4|
+|---------|-------|------|---------|
+|Spatial|-------|------|-------|
+|Data|No| Yes| No|
+|Material|No|Yes | No|
+
+|Subsystem 3|Subsystem 1|Subsystem 2|Subsystem 4|
+|--------|-----|-------|--------|
+|Spatial|------|-----|--------|
+|Data|No| Yes|No|
+|Material| No|No| Yes|
+
+|Subsystem 4|Subsystem 1|Subsystem 2|Subsystem 3|
+|-----|------|------|-----|
+|Spatial|-----|------|-----|
+|Data| No|No|Yes|
+|Material| No|No|Yes|
 
 
 
