@@ -1,4 +1,4 @@
-# Functions from user and design perspective:
+# 3.1 Functions from user and design perspective:
 | Sl | functions from user perspective | functions from designer perspective |
 | -- | ------ | ---------- |
 | 1 | The machine should be able to mix upto 4 sipces	| Yes the machine will be able to mix 4 spices 
@@ -13,17 +13,17 @@
 | 10 |  shouldt be user friendly | Yes it can be operated by any age people 
 
 
-# Function tree:
+# 3.2 Function tree:
 ![Screenshot (11)](https://user-images.githubusercontent.com/120299609/209835551-dc10f8b3-8e1c-46e4-b08c-7ae82b66e87a.png)
 
 
 
-# Function clustering:
+# 3.3 Function clustering:
 ![Screenshot (13)](https://user-images.githubusercontent.com/120299609/209951686-9db62e8f-2bef-4267-a1ae-41168651390d.png)
 
 
 
-# Subsystems Identified:
+# 3.4 Subsystems Identified:
 |SL| 	  Subsystem
 |--| ----|
 |1|	Holding unit
@@ -34,9 +34,9 @@
 
 
 
-# Interaction details:
 
-# Interaction details
+
+# 3.5 Interaction details
  |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
  |-----------|-----------|-----------|-----------|
  |Spatial|-----|---------|-----|
@@ -66,7 +66,7 @@
 
 
 
-# Morphological chart:
+# 3.6 Morphological chart:
 |Serial no.| Subfunction| Mean 1| Mean 2| Mean3| Mean 4|
 |-------|-------|-------|-------|-------|-------|
 |1|Power Supply|![image](https://user-images.githubusercontent.com/120299609/210102378-cde1a3b9-6e7d-47d7-97e2-75be58e42186.png)| ![image](https://user-images.githubusercontent.com/120299609/210102445-669f90a7-da3e-43ff-9ed8-78112fd07d30.png)| ![image](https://user-images.githubusercontent.com/120299609/210102524-5857f4fc-e7c6-4c01-9a8a-f075064b6708.png)|![image](https://user-images.githubusercontent.com/120299609/210102553-84e6408b-b899-4c0a-b47a-e2471c498b91.png)|
