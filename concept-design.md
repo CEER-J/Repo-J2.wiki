@@ -60,8 +60,14 @@
 
 
 # morphological chart:
-
-
+|Serial no.| Subfunction| Mean 1| Mean 2| Mean3| Mean 4|
+|-------|-------|-------|-------|-------|-------|
+|1|Power Supply|<img scr="https://user-images.githubusercontent.com/120103386/210093570-dd374496-acbf-40ce-97b9-782f2568abaf.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210094074-a5dd05c8-1212-43e5-8824-a796a10c63cf.jpeg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210094411-cd2a51ca-4b27-4b5e-97b7-574e35ec15ed.jpeg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210094447-6844f442-87eb-498c-81f1-97d0ba45593b.jpg" width="100" height="100">|
+|2|Packing|<img scr="https://user-images.githubusercontent.com/120103386/210095476-576c353e-82f5-4218-bd2d-9cb6de8f1a0e.jpg" width="100" height="100">|||
+|3|Spice Filling Mode||||
+|4|Mixing Blade|
+|5|Spice container||||
+|6|Shape of the machine||||
 
 
 
