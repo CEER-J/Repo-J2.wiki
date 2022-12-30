@@ -1,9 +1,9 @@
-# Need Statement
+# 2.1 Need Statement
 "A hotel needs a spice mixing machine so that it can reduce the time and manual effort of people".
 
 
 # Automatic spice mixing machine
-## Project objective, functions and constraints
+## 2.2 Project objective, functions and constraints
 
 | Sl | Question | Answer | Objective | Function | Constraints |
 | -- | -------- | ------ | --------- | -------- | ----------- |
@@ -29,7 +29,7 @@
 | 20 | is the packaging also automatic	| No the packaging is manual | | | yes |
 
 
-# Objectives
+# 2.3 Objectives
  |Sl.no | Objectives |
  | -- | ------------ |
 | 1 |	Semi-automatic mixing machine
@@ -38,7 +38,7 @@
 | 4 |	The machine should be user-friendly
 
 
-# Constraints
+# 2.4 Constraints
 | Sl.no | Constraints |
 | -- | ------- |
 | 1 |	The cost must be less than 3000Rs
@@ -48,7 +48,7 @@
 | 5 |	The machine should be completed within 3 months
 
 
-# Functions
+# 2.5 Functions
 | Sl  |            Functions
 | -- | ---- |
 | 1 |	The machine should have automatic buttons
@@ -58,7 +58,7 @@
 
 
 
-## problem definition
+## 2.6 Poblem definition
 "design an automatic spice mixing machine. Machine must not exceed the volume of 1 cubic feet , budget to build should not exceed Rs. 3500and machine must not weigh more than 2kgs.The machine should mix all the spices in definite proportions and give the desired masala."
 
 
