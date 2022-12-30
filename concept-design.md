@@ -63,11 +63,12 @@
 |Serial no.| Subfunction| Mean 1| Mean 2| Mean3| Mean 4|
 |-------|-------|-------|-------|-------|-------|
 |1|Power Supply|<img scr="https://user-images.githubusercontent.com/120103386/210093570-dd374496-acbf-40ce-97b9-782f2568abaf.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210094074-a5dd05c8-1212-43e5-8824-a796a10c63cf.jpeg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210094411-cd2a51ca-4b27-4b5e-97b7-574e35ec15ed.jpeg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210094447-6844f442-87eb-498c-81f1-97d0ba45593b.jpg" width="100" height="100">|
-|2|Packing|<img scr="https://user-images.githubusercontent.com/120103386/210095476-576c353e-82f5-4218-bd2d-9cb6de8f1a0e.jpg" width="100" height="100">|||
+|2|Packing|<img scr="https://user-images.githubusercontent.com/120103386/210098021-c9ed69a4-428e-463d-8f2a-03e11e3e7f98.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098046-28744834-a621-4bd5-a0e2-66d694de58dd.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098069-06abc401-501b-4414-b1f8-2a6cbbe15995.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098101-aa33ed78-528a-484a-82d6-9c3ad2b1399f.jpg" width="100" height="100">|
 |3|Spice Filling Mode||||
 |4|Mixing Blade|
 |5|Spice container||||
 |6|Shape of the machine||||
+
 
 
 
