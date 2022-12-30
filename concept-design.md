@@ -64,14 +64,13 @@
 |-------|-------|-------|-------|-------|-------|
 |1|Power Supply|<img scr="https://user-images.githubusercontent.com/120103386/210093570-dd374496-acbf-40ce-97b9-782f2568abaf.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210094074-a5dd05c8-1212-43e5-8824-a796a10c63cf.jpeg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210094411-cd2a51ca-4b27-4b5e-97b7-574e35ec15ed.jpeg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210094447-6844f442-87eb-498c-81f1-97d0ba45593b.jpg" width="100" height="100">|
 |2|Packing|<img scr="https://user-images.githubusercontent.com/120103386/210098021-c9ed69a4-428e-463d-8f2a-03e11e3e7f98.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098046-28744834-a621-4bd5-a0e2-66d694de58dd.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098069-06abc401-501b-4414-b1f8-2a6cbbe15995.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098101-aa33ed78-528a-484a-82d6-9c3ad2b1399f.jpg" width="100" height="100">|
-|3|Spice Filling Mode||||
-|4|Mixing Blade|
+|3|Spice Mixing bowl|<img scr="https://user-images.githubusercontent.com/120103386/210098822-d20041a4-c052-4561-bbde-e3d5f759c79c.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098915-ed5a6d70-7dc2-46fb-8e56-53f0ac2c2658.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098936-5d455c4c-2ce7-4ccf-9c2b-306556f7d757.png" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098964-d21f4f0c-758a-4ff3-92ba-ec0440f73680.jpg" width="100" height="100">|
+|4|Mixing Blade|<img scr="https://user-images.githubusercontent.com/120103386/210098434-cc4c40fb-0b54-4c7b-b954-52cacf3b0d6a.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098511-fc7630d1-3583-4171-9bac-cf920b1af5e4.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098553-d9cef1b1-380e-4eb2-94c5-6be490502bd8.jpg" width="100" height="100">|<img scr="https://user-images.githubusercontent.com/120103386/210098577-17b13d7e-dc32-458e-ade7-99259c92d98c.jpg" width="100" height="100"> 
 |5|Spice container||||
 |6|Shape of the machine||||
 
 
 
-
-
+![Picture13]()
 
 
