@@ -24,6 +24,13 @@
 
 
 # subsystems identified:
+|SL| 	  Subsystem
+|--| ----|
+|1|	Holding unit
+|2|	indication unit
+|3|	mixing unit
+|4|	packaging unit
+
 
 
 
