@@ -26,10 +26,7 @@
 # 3.4 Subsystems Identified:
 |SL| 	  Subsystem
 |--| ----|
-|1|	Holding unit
-|2|	indication unit
-|3|	mixing unit
-|4|	packaging unit
+
 
 
 
@@ -57,9 +54,7 @@
 
 |Packaging Unit|Holding Unit|Indication Unit|Mixing Unit|
 |-----|------|------|-----|
-|Spatial|No|No|Yes|
-|Data| No|No|Yes|
-|Material| No|No|Yes|
+
 
 
 
