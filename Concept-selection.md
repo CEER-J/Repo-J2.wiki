@@ -38,7 +38,7 @@
 
 # 5.4 Selected design:
     
-![selected](https://user-images.githubusercontent.com/120246052/210066358-4ac6c061-d267-4b2d-823d-9ff786446a93.jpeg)
+<img src="https://user-images.githubusercontent.com/120299609/210086624-82fd0771-0c16-4f27-836a-38630e0c9e1b.jpg" width="700" height="700">
 
 
 
