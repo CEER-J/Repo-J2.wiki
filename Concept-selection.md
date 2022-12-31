@@ -7,7 +7,13 @@
 # 5.2 Weightage of objectives:
 | Objectives| Weightage|
 |-----------|----------|
-
+|Cost|7|
+|Safety|9|
+|Aesthetics|6|
+|Portable|6|
+|Hygine|7|
+|Size|6|
+|Weight|5|
 
 
 
