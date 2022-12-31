@@ -13,7 +13,7 @@
 | 4 | what is the budget of the machine | the budget will be 3500rs  | | | yes |
 | 5 | whether machine is user friendly | yes it is user friendly | yes |
 | 6 |  what is the time limit for completion of the mixing of spices |	it can mix spices in 2 to 3 min | | yes |
-| 7 | what is the dimension of the machine | 1*1*1feet  | | |yes |
+| 7 | what is the dimension of the machine | 1x1x1feet  | | |yes |
 | 8 |  capacity of the mixing bowl | 100 to 150grams | yes |
 | 9 | how is the installaton process | it is easy to install | yes | 
 | 10 | what is the time for preparing the machine | the time is around 2 months | | | yes |
