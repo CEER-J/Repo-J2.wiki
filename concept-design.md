@@ -37,27 +37,27 @@
 
 
 # 3.5 Interaction details
- |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
+ |Holding Unit|Indication Unit|Mixing Unit|Packaging Unit|
  |-----------|-----------|-----------|-----------|
- |Spatial|-----|---------|-----|
+ |Spatial|No|No|Yes|
  |Data|Yes| No| No|
  |Material| No|Yes|No|
 
-|Subsystem 2|Subsystem 1|Subsystem 3| Subsystem 4|
+|Indication Unit|Holding Unit|Mixing Unit|Packaging Unit|
 |---------|-------|------|---------|
-|Spatial|-------|------|-------|
+|Spatial|No|Yes|No|
 |Data|No| Yes| No|
 |Material|No|Yes | No|
 
-|Subsystem 3|Subsystem 1|Subsystem 2|Subsystem 4|
+|Mixing Unit|Holding Unit|Indication Unit|Packaging Unit|
 |--------|-----|-------|--------|
-|Spatial|------|-----|--------|
+|Spatial|No|Yes|Yes|
 |Data|No| Yes|No|
 |Material| No|No| Yes|
 
-|Subsystem 4|Subsystem 1|Subsystem 2|Subsystem 3|
+|Packaging Unit|Holding Unit|Indication Unit|Mixing Unit|
 |-----|------|------|-----|
-|Spatial|-----|------|-----|
+|Spatial|No|No|Yes|
 |Data| No|No|Yes|
 |Material| No|No|Yes|
 
