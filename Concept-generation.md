@@ -6,6 +6,7 @@
 
 # 4.2 Design concept 2(Nisarga)
 
+![IMG_20221231_065656](https://user-images.githubusercontent.com/120246052/210120998-2c0b3d73-37fe-4ac8-b0b7-cd7bd669c91f.jpg)
 
 
 
