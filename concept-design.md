@@ -1,16 +1,16 @@
 # 3.1 Functions from user and design perspective:
 | Sl | functions from user perspective | functions from designer perspective |
 | -- | ------ | ---------- |
-| 1 | The machine should be able to mix upto 4 sipces	| Yes the machine will be able to mix 4 spices 
-| 2 | The machine should not make al lot of noise	| Yes the machine has silent operation
-| 3 | he machine should be budget friendly	| Yes the machine has a budget of 3500rs
-| 4 | the machine should have packaging option	| yes the masala is packed and brought to you
-| 5 |  the battery should last upto 15ours	| The machine battery will last upto 8 hours 
-| 6 |    it should be able to mix the spices properly | Iit will mix the spices in definite proportion 
-| 7 | it should mix wet and dry spices | It will mix only dry spices
-| 8 | it should indicate when the mixing is completed | It will indicate you when the mixing is completed 
-| 9 | It should be  fully automatic | 	only the mixing is fully automatic the packaging is manual 
-| 10 |  should be user friendly | Yes it can be operated by any age people 
+| 1 | The machine should be able to mix upto 4 spices	| Yes the machine will be able to mix 4 spices 
+| 2 | The machine should not make a lot of noise	| Yes the machine has silent operation
+| 3 | The machine should be budget friendly	| Yes the machine has a budget of 3500rs
+| 4 | The machine should have packaging option	| Yes the masala is packed and brought to you
+| 5 |  The battery should last upto 15 hours	| The machine battery will last upto 8 hours 
+| 6 |    It should be able to mix the spices properly | It will mix the spices in definite proportion 
+| 7 | It should mix wet and dry spices | It will mix only dry spices
+| 8 | It should indicate when the mixing is completed | It will indicate you when the mixing is completed 
+| 9 | It should be  fully automatic | 	Only the mixing is fully automatic the packaging is manual 
+| 10 |  Should be user friendly | Yes it can be operated by any age people 
 
 
 # 3.2 Function tree:
