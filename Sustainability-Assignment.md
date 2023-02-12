@@ -1,1 +1,3 @@
-Ass
+Nisarga bashetti
+|Problem|Solution|
+|-------|--------|
